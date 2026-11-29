@@ -1,8 +1,8 @@
 // Mounts the demos on each docs page and handles page switching.
-import { L, h, demo, rowReducerUI, show, matrixTable, parsePoly } from "./explorer.js?v=5591b17725";
-import { workbench, workbenchFunctions } from "./workbench.js?v=5591b17725";
-import { parseCell, setContext, CTX } from "./workbench-eval.js?v=5591b17725";
-import { mountRunboxes } from "./runbox.js?v=5591b17725";
+import { L, h, demo, rowReducerUI, show, matrixTable, parsePoly } from "./explorer.js?v=af897c876d";
+import { workbench, workbenchFunctions } from "./workbench.js?v=af897c876d";
+import { parseCell, setContext, CTX } from "./workbench-eval.js?v=af897c876d";
+import { mountRunboxes } from "./runbox.js?v=af897c876d";
 
 const M = (rows) => rows.map((r) => r.map(String));
 const T = L.teach;

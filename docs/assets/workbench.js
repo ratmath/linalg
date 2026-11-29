@@ -1,8 +1,8 @@
 // The exact workbench: named matrices you type rationals into, a command line
 // for expressions, buttons for the library's exact operations, and a log.
-import * as L from "./linalg.js?v=5591b17725";
-import { h, matrixTable } from "./explorer.js?v=5591b17725";
-import { evaluate, parseCell, FUNCTIONS, Poly, Rec, Note, EvalError, setContext, fromCells, cellText, FMatrix, ModP } from "./workbench-eval.js?v=5591b17725";
+import * as L from "./linalg.js?v=af897c876d";
+import { h, matrixTable } from "./explorer.js?v=af897c876d";
+import { evaluate, parseCell, FUNCTIONS, Poly, Rec, Note, EvalError, setContext, fromCells, cellText, FMatrix, ModP } from "./workbench-eval.js?v=af897c876d";
 
 const { Matrix, Rational, AlgebraicReal, ComplexAlgebraic, RationalInterval } = L;
 const STORE = "ratmath-linalg-workbench-v1";
